@@ -17,4 +17,4 @@ Welcome to **Mona Lisa Heist**! You have one night to steal the Mona Lisa and le
 - 🖼️ **You Are the Thief** — A map, a plan and a copy of the Mona Lisa
 - 🧩 **Puzzles in Every Scene** — Circuit breakers, laser beams, guards on patrol, an old lock and more
 - 💡 **One Hint at a Time** — Matched to where you are, never the answer
-- 🔓 **First Scene Free** — Unlock the full game with a single purchase
+- 🔓 **First Two Scenes Free** — Unlock the full game with a single purchase

@@ -59,7 +59,7 @@ Google's handling of this data is described in [Google's Privacy Policy](https:/
 
 ## 5.0 In-App Purchase
 
-Depending on your country, the first scene is free and the full game unlocks the others, or every scene is free with ads and the full game removes the ads. The full game is a one-time purchase processed entirely by Apple through the App Store. We never receive your payment information. Apple's handling of purchases is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
+Depending on your country, the first two scenes are free and the full game unlocks the others, or every scene is free with ads and the full game removes the ads. The full game is a one-time purchase processed entirely by Apple through the App Store. We never receive your payment information. Apple's handling of purchases is covered by [Apple's Privacy Policy](https://www.apple.com/legal/privacy/).
 
 <br>
 

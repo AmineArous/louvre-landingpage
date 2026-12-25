@@ -38,7 +38,7 @@ Mona Lisa Heist does not require an account. All data is stored locally on your 
 ## 4.0 Full Game
 
 ### 4.1 One-Time Purchase
-Depending on your country, the prologue and the first scene are free and the full game unlocks the seven other scenes, or every scene is free with ads and the full game removes the ads. It is a one-time purchase. There is no subscription.
+Depending on your country, the prologue and the first two scenes are free and the full game unlocks the six other scenes, or every scene is free with ads and the full game removes the ads. It is a one-time purchase. There is no subscription.
 
 ### 4.2 Restoring
 You can restore your purchase on any device signed in with the same Apple Account using "Restore Purchases" in the App.
