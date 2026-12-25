@@ -2,9 +2,9 @@
 page_title                                : "Escape Room: Mona Lisa Heist"
 
 # App Info
-ios_app_id                                :
+ios_app_id                                : 6852072687
 
-appstore_link                             :
+appstore_link                             : https://apps.apple.com/app/id6852072687
 playstore_link                            :
 presskit_download_link                    :
 
@@ -13,7 +13,7 @@ app_name                                  : "Mona Lisa Heist"
 app_price                                 : Free
 app_description                           : "One night to steal the Mona Lisa. Case the Louvre by day, hide until closing time, then cross the museum room after room and swap her for your copy."
 
-enable_smart_app_banner                   : false
+enable_smart_app_banner                   : true
 
 
 
