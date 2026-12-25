@@ -9,7 +9,7 @@ include_in_header: true
 ### `Initial Release`
 # **Version 1.0**
 
-Welcome to **Vol au Louvre**! You have one night to steal the Mona Lisa and leave a copy in her place.
+Welcome to **Mona Lisa Heist**! You have one night to steal the Mona Lisa and leave a copy in her place.
 
 #### Features
 

@@ -1,5 +1,5 @@
 #page title
-page_title                                : "Escape Room: Vol au Louvre"
+page_title                                : "Escape Room: Mona Lisa Heist"
 
 # App Info
 ios_app_id                                :
@@ -9,7 +9,7 @@ playstore_link                            :
 presskit_download_link                    :
 
 app_icon                                  : assets/appicon.png
-app_name                                  : "Vol au Louvre"
+app_name                                  : "Mona Lisa Heist"
 app_price                                 : Free
 app_description                           : "One night to steal the Mona Lisa. Case the Louvre by day, hide until closing time, then cross the museum room after room and swap her for your copy."
 

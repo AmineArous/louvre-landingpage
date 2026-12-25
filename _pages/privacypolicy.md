@@ -9,7 +9,7 @@ December 25, 2026
 
 # Privacy Policy
 
-At **Vol au Louvre**, your privacy is our top priority.
+At **Mona Lisa Heist**, your privacy is our top priority.
 
 <br>
 
@@ -21,7 +21,7 @@ Your progress in each scene and the last scene you played are stored only on you
 
 ## 2.0 Anonymous Usage Statistics
 
-To understand how the game is played and improve it, Vol au Louvre uses **Google Analytics for Firebase**. It records:
+To understand how the game is played and improve it, Mona Lisa Heist uses **Google Analytics for Firebase**. It records:
 
 - When a scene is started and when it is completed  
 - When a hint is opened, and at which step of the scene  
@@ -35,7 +35,7 @@ These events are tied to a random identifier generated for this installation of 
 
 ## 3.0 Advertising
 
-In some countries, every scene of Vol au Louvre is free and the game shows ads through **Google AdMob**: a rewarded ad before each new hint, and a full-screen ad after a scene is completed. Elsewhere, the game shows no ads at all. Buying the full game removes the ads.
+In some countries, every scene of Mona Lisa Heist is free and the game shows ads through **Google AdMob**: a rewarded ad before each new hint, and a full-screen ad after a scene is completed. Elsewhere, the game shows no ads at all. Buying the full game removes the ads.
 
 Where the game shows ads:
 
@@ -65,13 +65,13 @@ Depending on your country, the first scene is free and the full game unlocks the
 
 ## 6.0 Other Permissions
 
-Vol au Louvre does not request access to your microphone, location, photos, contacts, calendar or camera.
+Mona Lisa Heist does not request access to your microphone, location, photos, contacts, calendar or camera.
 
 <br>
 
 ## 7.0 Children's Privacy
 
-Vol au Louvre does not knowingly collect personal information from children under 13. The anonymous usage statistics described above are not tied to anyone's identity. In the countries where the game is played with ads, the App contains ads.
+Mona Lisa Heist does not knowingly collect personal information from children under 13. The anonymous usage statistics described above are not tied to anyone's identity. In the countries where the game is played with ads, the App contains ads.
 
 <br>
 

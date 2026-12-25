@@ -9,19 +9,19 @@ December 2026
 
 # Terms of Use
 
-Welcome to **Vol au Louvre**. By downloading or using the app, you agree to these terms.
+Welcome to **Mona Lisa Heist**. By downloading or using the app, you agree to these terms.
 
 <br>
 
 ## 1.0 Acceptance of Terms
 
-By accessing and using **Vol au Louvre** ("the App"), you accept and agree to be bound by these Terms of Use and by Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).  
+By accessing and using **Mona Lisa Heist** ("the App"), you accept and agree to be bound by these Terms of Use and by Apple's [Licensed Application End User License Agreement](https://www.apple.com/legal/internet-services/itunes/dev/stdeula/).  
 
 <br>
 
 ## 2.0 Description of Service
 
-Vol au Louvre is an escape game in eight scenes set in the Louvre, after a short prologue. The App uses:
+Mona Lisa Heist is an escape game in eight scenes set in the Louvre, after a short prologue. The App uses:
 - Local device storage to save your progress  
 - The App Store (StoreKit) for the optional full game purchase  
 - Google AdMob, in the countries where the game is played with ads (see the [Privacy Policy](../privacypolicy/))  
@@ -31,7 +31,7 @@ Vol au Louvre is an escape game in eight scenes set in the Louvre, after a short
 
 ## 3.0 No Account Required
 
-Vol au Louvre does not require an account. All data is stored locally on your device. You are responsible for the security of your device.
+Mona Lisa Heist does not require an account. All data is stored locally on your device. You are responsible for the security of your device.
 
 <br>
 
