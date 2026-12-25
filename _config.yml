@@ -1,0 +1,114 @@
+#page title
+page_title                                : "Escape Room: Vol au Louvre"
+
+# App Info
+ios_app_id                                :
+
+appstore_link                             :
+playstore_link                            :
+presskit_download_link                    :
+
+app_icon                                  : assets/appicon.png
+app_name                                  : "Vol au Louvre"
+app_price                                 : Free
+app_description                           : "One night to steal the Mona Lisa. Case the Louvre by day, hide until closing time, then cross the museum room after room and swap her for your copy."
+
+enable_smart_app_banner                   : false
+
+
+
+# Information About Yourself
+your_name                                 : SixtyEdge
+your_link                                 : 
+your_city                                 : Paris
+email_address                             : sixtyedge@gmail.com
+facebook_username                         :
+instagram_username                        :
+twitter_username                          :
+github_username                           :
+youtube_username                          :
+
+
+
+# Feature List
+features                                  :
+
+  - title                                 : Eight Scenes, One Heist
+    description                           : From the Pyramid by day to the banks of the Seine by night, through the Victory staircase, the Apollo Gallery and the Grande Galerie.
+    fontawesome_icon_name                 : landmark
+
+  - title                                 : You Are the Thief
+    description                           : A collector with a map, a plan and a copy of the Mona Lisa. Take the original, leave the copy.
+    fontawesome_icon_name                 : mask
+
+  - title                                 : Puzzles in Every Scene
+    description                           : Circuit breakers to trip, laser beams to bend with mirrors, guards to slip past, a code glimpsed in a mirror and more.
+    fontawesome_icon_name                 : puzzle-piece
+
+  - title                                 : The Louvre After Dark
+    description                           : A setting of its own for each scene, most of them by night.
+    fontawesome_icon_name                 : moon
+
+  - title                                 : One Hint at a Time
+    description                           : A hint matched to where you are in the scene. Never the answer.
+    fontawesome_icon_name                 : lightbulb
+
+  - title                                 : First Scene Free
+    description                           : No account needed.
+    fontawesome_icon_name                 : unlock
+
+
+
+# Theme Settings
+topbar_color                              : "#0F1A15"
+topbar_transparency                       : 0.95
+topbar_title_color                        : "#ffffff"
+
+cover_image                               : assets/headerimage.png
+cover_overlay_color                       : "#0F1A15"
+cover_overlay_transparency                : 0.8
+
+device_color                              : black
+
+body_background_color                     : "#ffffff"
+
+link_color                                : "#8F6B2E"
+
+app_title_color                           : "#ffffff"
+app_price_color                           : "#E6CB8A"
+app_description_color                     : "#E4D9C1"
+
+feature_title_color                       : "#0F1A15"
+feature_text_color                        : "#64748b"
+
+feature_icons_foreground_color            : "#8F6B2E"
+feature_icons_background_color            : "#F6EEDC"
+
+social_icons_foreground_color             : "#64748b"
+social_icons_background_color             : "#f1f5f9"
+
+footer_text_color                         : "#94a3b8"
+
+
+
+####################################################
+### Jekyll Configuration. No need to touch this. ###
+####################################################
+
+# Set the Sass partials directory, as we're using @imports
+sass:
+  style: :compressed # You might prefer to minify using :compressed
+
+# Exclude these files from your production _site
+exclude:
+  - LICENSE
+  - README.md
+  - CNAME
+
+collections:
+  pages:
+    output: true
+    permalink: /:path/
+
+# Markdown rendering
+markdown: kramdown
